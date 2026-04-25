@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/villa-ops-preview.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/villa-ops-preview.html"
+  status = 200
